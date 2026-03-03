@@ -1,3 +1,3 @@
 #  My-first-arduno-project
 
-my frst ardounno project
+my first Arduino project
